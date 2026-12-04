@@ -78,7 +78,7 @@ The password is `WEC`.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T16:50:53.335Z  
+**Submitted:** 2026-12-04T16:51:00.720Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
