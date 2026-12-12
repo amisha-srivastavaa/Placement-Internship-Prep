@@ -56,9 +56,9 @@ Explanation: No operation can be applied, we just shift the 0 to the end.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 24.83%)  
-**Memory:** 13.3 MB (beats 15.95%)  
-**Submitted:** 2026-12-10T19:41:56.492Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 13.3 MB (beats 15.98%)  
+**Submitted:** 2026-12-12T19:03:05.527Z  
 
 ```cpp
 class Solution {
