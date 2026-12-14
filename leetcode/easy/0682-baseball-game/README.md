@@ -77,15 +77,15 @@ Since the record is empty, the total sum is 0.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 12.8 MB (beats 21.89%)  
-**Submitted:** 2026-12-04T17:03:08.002Z  
+**Memory:** 13 MB (beats 7.31%)  
+**Submitted:** 2026-12-14T19:12:10.362Z  
 
 ```cpp
 class Solution {
 public:
     int calPoints(vector<string>& operations) {
      stack<int> st;
-
+  
         for (const string& op : operations) {
             if (op == "C") {
                 st.pop();
@@ -95,8 +95,8 @@ public:
                 int top1 = st.top();
                 st.pop();
                 int top2 = st.top();
-                st.push(top1);          // restore top1
-                st.push(top1 + top2);   // push their sum
+                st.push(top1);          
+                st.push(top1 + top2); 
             } else {
                 st.push(stoi(op));
             }
