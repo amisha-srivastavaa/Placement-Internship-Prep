@@ -2,7 +2,7 @@ class Solution {
 public:
     int calPoints(vector<string>& operations) {
      stack<int> st;
-
+  
         for (const string& op : operations) {
             if (op == "C") {
                 st.pop();
@@ -12,8 +12,8 @@ public:
                 int top1 = st.top();
                 st.pop();
                 int top2 = st.top();
-                st.push(top1);          // restore top1
-                st.push(top1 + top2);   // push their sum
+                st.push(top1);          
+                st.push(top1 + top2); 
             } else {
                 st.push(stoi(op));
             }
