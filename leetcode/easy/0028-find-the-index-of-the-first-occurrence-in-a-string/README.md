@@ -40,8 +40,8 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9.2 MB (beats 31.09%)  
-**Submitted:** 2026-12-23T18:26:13.499Z  
+**Memory:** 9.2 MB (beats 31.04%)  
+**Submitted:** 2026-12-24T03:44:27.007Z  
 
 ```cpp
 class Solution {
