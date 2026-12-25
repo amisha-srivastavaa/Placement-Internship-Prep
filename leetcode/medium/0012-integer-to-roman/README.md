@@ -25,8 +25,6 @@ Given an integer, convert it to a Roman numeral.
 
  
 
-Original
-C++
  **Example 1:** 
 
  **Input:** num = 3749
@@ -83,9 +81,9 @@ Note: 49 is not 1 (I) less of 50 (L) because the conversion is based on decimal 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 3 ms (beats 88.53%)  
-**Memory:** 9.3 MB (beats 67.63%)  
-**Submitted:** 2026-12-24T18:18:41.539Z  
+**Runtime:** 1 ms (beats 98.37%)  
+**Memory:** 9.3 MB (beats 76.58%)  
+**Submitted:** 2026-12-25T18:30:15.400Z  
 
 ```cpp
 class Solution {
