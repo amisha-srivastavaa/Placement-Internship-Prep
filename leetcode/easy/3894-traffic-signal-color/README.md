@@ -47,9 +47,9 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 29.07%)  
-**Memory:** 7.6 MB (beats 98.87%)  
-**Submitted:** 2026-12-26T18:29:00.542Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 7.7 MB (beats 68.21%)  
+**Submitted:** 2026-12-27T03:21:01.106Z  
 
 ```cpp
 class Solution {
