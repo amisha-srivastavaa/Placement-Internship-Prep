@@ -48,8 +48,8 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.7 MB (beats 68.21%)  
-**Submitted:** 2026-12-27T03:21:01.106Z  
+**Memory:** 7.8 MB (beats 68.21%)  
+**Submitted:** 2026-12-27T03:57:07.597Z  
 
 ```cpp
 class Solution {
