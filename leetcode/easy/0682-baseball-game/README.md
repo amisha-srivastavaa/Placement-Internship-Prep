@@ -8,14 +8,18 @@ You are keeping the scores for a baseball game with strange rules. At the beginn
 
 You are given a list of strings `operations`, where `operations[i]` is the `ith` operation you must apply to the record and is one of the following:
 
-- An integer x. Record a new score of x.
-- '+'. Record a new score that is the sum of the previous two scores.
-- 'D'. Record a new score that is the double of the previous score.
-- 'C'. Invalidate the previous score, removing it from the record.
+- An integer `x`.
+- Record a new score of `x`.
+- `'+'`.
+- Record a new score that is the sum of the previous two scores.
+- `'D'`.
+- Record a new score that is the double of the previous score.
+- `'C'`.
+- Invalidate the previous score, removing it from the record.
 
-Return  *the sum of all the scores on the record after applying all the operations*.
+Return *the sum of all the scores on the record after applying all the operations*.
 
-The test cases are generated such that the answer and all intermediate calculations fit in a  **32-bit**  integer and that all operations are valid.
+The test cases are generated such that the answer and all intermediate calculations fit in a **32-bit** integer and that all operations are valid.
 
  
 
@@ -68,17 +72,17 @@ Since the record is empty, the total sum is 0.
 
  **Constraints:** 
 
-- 1 <= operations.length <= 1000
-- operations[i] is "C", "D", "+", or a string representing an integer in the range [-3  *104, 3*  104].
-- For operation "+", there will always be at least two previous scores on the record.
-- For operations "C" and "D", there will always be at least one previous score on the record.
+- `1 <= operations.length <= 1000`
+- `operations[i]` is `"C"`, `"D"`, `"+"`, or a string representing an integer in the range `[-3 *104, 3* 104]`.
+- For operation `"+"`, there will always be at least two previous scores on the record.
+- For operations `"C"` and `"D"`, there will always be at least one previous score on the record.
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 13 MB (beats 7.31%)  
-**Submitted:** 2026-12-14T19:12:10.362Z  
+**Runtime:** 1 ms (beats 42.16%)  
+**Memory:** 12.7 MB (beats 36.22%)  
+**Submitted:** 2026-12-29T17:33:39.780Z  
 
 ```cpp
 class Solution {
