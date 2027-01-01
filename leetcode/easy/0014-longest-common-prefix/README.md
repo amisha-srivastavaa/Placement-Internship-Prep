@@ -10,8 +10,6 @@ If there is no common prefix, return an empty string `""`.
 
  
 
-Original
-C++
  **Example 1:** 
 
 ```
@@ -41,8 +39,8 @@ Explanation: There is no common prefix among the input strings.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 12 MB (beats 24.51%)  
-**Submitted:** 2026-12-30T18:18:26.284Z  
+**Memory:** 11.8 MB (beats 40.14%)  
+**Submitted:** 2027-01-01T18:08:21.618Z  
 
 ```cpp
 class Solution {
